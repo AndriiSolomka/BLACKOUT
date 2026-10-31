@@ -1,0 +1,23 @@
+{
+  "name": "blackout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BLACKOUT — 2D top-down puzzle about an electrician restoring power in a dark apartment block",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sprites": "node tools/build-sprites.mjs",
+    "levels": "node tools/build-levels.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  }
+}
