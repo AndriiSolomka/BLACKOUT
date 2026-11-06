@@ -1,0 +1,53 @@
+{
+  "tileSize": 32,
+  "mapWidth": 40,
+  "mapHeight": 30,
+  "player": {
+    "walkSpeed": 120,
+    "runSpeed": 190,
+    "bodySize": 18,
+    "interactRadius": 44,
+    "hitInvulnerability": 1.2
+  },
+  "stamina": {
+    "drainTime": 3,
+    "recoverTime": 6,
+    "minToRun": 0.3
+  },
+  "battery": {
+    "max": 150,
+    "drainPerSecond": 2.5,
+    "pickupBonus": 25,
+    "lowThreshold": 25,
+    "criticalThreshold": 10
+  },
+  "light": {
+    "ambientRadius": 48,
+    "coneLength": 260,
+    "coneAngle": 55,
+    "coneRays": 40,
+    "penumbra": 18
+  },
+  "puddle": {
+    "penalty": 15,
+    "knockback": 220,
+    "cooldown": 1
+  },
+  "rat": {
+    "penalty": 10,
+    "patrolSpeed": 60,
+    "chaseSpeed": 105,
+    "fleeSpeed": 150,
+    "detectRadius": 140,
+    "fleeTime": 1.6,
+    "knockback": 200
+  },
+  "stars": [60, 30, 0],
+  "levels": [
+    { "id": 1, "name": "Підвал", "startCharge": 100, "timer": 0 },
+    { "id": 2, "name": "Перший поверх", "startCharge": 100, "timer": 0 },
+    { "id": 3, "name": "Другий поверх", "startCharge": 110, "timer": 0 },
+    { "id": 4, "name": "Затоплений поверх", "startCharge": 110, "timer": 0 },
+    { "id": 5, "name": "Дах і генератор", "startCharge": 120, "timer": 240 }
+  ]
+}
